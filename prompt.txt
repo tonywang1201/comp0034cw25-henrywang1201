@@ -1,0 +1,1 @@
+参照pdf中的作业要求，使用streamlit构建app，代码需要满足PEP8要求，使用src布局，src下有data文件夹包，内存有给你的两个csv，和data目录平级有我的streamlit_app文件夹，里面有主程序app.py。参照我给你的页面截图wireframe1.png，先给app.py制作一个基础页面。

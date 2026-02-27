@@ -1,0 +1,26 @@
+# Add basic project information and dependencies
+[project]
+name = "cw_streamlit_app"  # Add a name for your app here. Name must not contain spaces.
+version = "2026.01"
+requires-python = ">=3.12"
+# Add any dependenices (packages/libraries) your app needs to run e.g. "flask", "dash", "plotly", etc.
+dependencies = [
+    "streamlit",
+    "pandas",
+    "openpyxl",
+    "plotly",
+    "kaleido",
+    "pytest",
+    "pytest-cov",
+    "pylint"
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+# Specify the project code package location if not in src
+# See https://setuptools.pypa.io/en/latest/userguide/pyproject_config.html#setuptools-specific-configuration
+[tool.setuptools.packages.find]
+
+# Add other details you wish. Please do not include your name.
